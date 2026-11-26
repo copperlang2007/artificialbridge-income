@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>artificialBRIDGE Income — AI Systems. Recurring Income.</title>
+  <meta name="description" content="Intelligent AI agents and automated systems that build sustainable recurring revenue streams. Built by operators for operators." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="tokens.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "artificialBRIDGE Income",
+    "url": "https://theartificialbridge.com",
+    "description": "AI systems that generate recurring income"
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <img src="assets/logo.jpg" alt="artificialBRIDGE" class="logo" />
+      <nav class="nav" style="display:flex;gap:1.5rem;align-items:center;">
+        <a href="#systems" style="color:var(--ink-700);text-decoration:none;">Systems</a>
+        <a href="#paths" style="color:var(--ink-700);text-decoration:none;">Paths</a>
+        <a href="#about" style="color:var(--ink-700);text-decoration:none;">About</a>
+        <a href="#contact" class="btn btn-primary">Schedule a Conversation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-content">
+        <h1>AI Systems.<br><span>Recurring Income.</span></h1>
+        <p>Intelligent agents and automated systems that compound revenue while you focus on what only you can do. Built by operators who understand real books of business.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Schedule a Conversation</a>
+          <a href="#systems" class="btn btn-ghost">Explore Systems</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/hero.jpg" alt="AI income dashboard showing recurring revenue" />
+      </div>
+    </section>
+
+    <section id="systems" class="container">
+      <div class="section-header">
+        <h2>The systems that work while you sleep</h2>
+        <p>Three production-ready income systems, each designed for specific operator outcomes. No generic SaaS. No fluff.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Content & Authority Agents</h3>
+          <p>Daily thought leadership, SEO content, and social systems that attract high-intent clients without daily input.</p>
+          <p style="margin-top:1rem;font-weight:600;color:var(--gold-500);">From $1,497/mo</p>
+        </div>
+        <div class="card">
+          <h3>Lead Gen & Qualification</h3>
+          <p>Agents that research, outreach, and pre-qualify prospects so your calendar only sees ready conversations.</p>
+          <p style="margin-top:1rem;font-weight:600;color:var(--gold-500);">From $2,497 setup + retainer</p>
+        </div>
+        <div class="card">
+          <h3>Revenue Intelligence</h3>
+          <p>Automated reconciliation, expansion signals, and retention workflows that protect and grow existing revenue.</p>
+          <p style="margin-top:1rem;font-weight:600;color:var(--gold-500);">Custom from $4,997</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="paths" style="background:var(--cream-100);">
+      <div class="container">
+        <div class="section-header">
+          <h2>Choose your path</h2>
+          <p>Start with clarity. Scale with systems. Every engagement begins with a conversation, not a form.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Starter Map</h3>
+            <p>One focused system mapped to your current book or audience. Clear scope, fixed price, live in 14 days.</p>
+            <a href="#contact" class="btn btn-primary" style="margin-top:1.5rem;">Get the Map — $297</a>
+          </div>
+          <div class="card">
+            <h3>Full System Build</h3>
+            <p>End-to-end autonomous agent stack with monitoring, iteration, and outcome tracking. Built for operators ready to compound.</p>
+            <a href="#contact" class="btn btn-ghost" style="margin-top:1.5rem;">Discuss the Build</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container">
+      <div class="section-header">
+        <h2>Built by operators</h2>
+        <p>We run the same books we build systems for. Medicare commission infrastructure, retention engines, and now income systems — all from the same philosophy: real outcomes, not demos.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <h2 style="color:var(--cream-50);">Schedule a conversation</h2>
+      <p style="margin:0.5rem 0 1.5rem;opacity:0.85;">Tell us about your book or audience. We’ll reply within one business day with next steps.</p>
+      <form id="lead-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Name" required />
+          <input type="email" name="email" placeholder="Email" required />
+        </div>
+        <div class="form-row">
+          <input type="text" name="book" placeholder="Current book size or focus (optional)" />
+          <button type="submit" class="btn btn-primary">Send</button>
+        </div>
+      </form>
+      <p class="success" id="success">Thank you. We’ll be in touch shortly.</p>
+      <p style="margin-top:3rem;font-size:0.85rem;opacity:0.7;">
+        artificialBRIDGE Income is a product of artificialBRIDGE. Not a government site. Results vary based on implementation and market conditions. No guarantees of specific income.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+      document.getElementById('success').style.display = 'block';
+      form.reset();
+    }
+  </script>
+</body>
+</html>
